@@ -1,0 +1,9 @@
+<?php
+
+/**
+ * Implements hook_page_attachments_alter().
+ */
+function abjs_demo_page_attachments_alter(array &$attachments) {
+  // Attach AB testing helper library to all pages.
+  $attachments['#attached']['library'][] = 'abjs_demo/ab-testing-helper';
+}

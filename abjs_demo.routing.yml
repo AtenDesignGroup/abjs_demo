@@ -1,0 +1,10 @@
+abjs_demo.ip_detection:
+  path: '/api/ip-check'
+  defaults:
+    _controller: '\Drupal\abjs_demo\Controller\IpDetectionController::check'
+  requirements:
+    _access: 'TRUE'
+  methods:
+    - GET
+  options:
+    no_cache: TRUE

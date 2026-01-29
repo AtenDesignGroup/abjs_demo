@@ -1,0 +1,5 @@
+name: A/B Test JS Demo
+type: module
+description: Demo code from Jan 28, 2026 webinar on A/B testing with JavaScript
+package: Custom
+core_version_requirement: ^10 || ^11

@@ -1,0 +1,6 @@
+ab-testing-helper:
+  version: 1.0.0
+  js:
+    js/abjs_demo.ab-testing-helper.js: {}
+  dependencies:
+    - core/drupal
